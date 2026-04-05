@@ -1,0 +1,9 @@
+pytesseract
+Pillow
+opencv-python
+numpy
+flask
+pdf2image
+transformers
+torch
+nltk
